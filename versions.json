@@ -33,7 +33,9 @@
     },
     "YesanCalendar": {
       "version": "1.0.0",
-      "url": ""
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.0/YesanCalendar.exe",
+      "notes": "예산군문예회관 업무캘린더 (단독 실행본)",
+      "updated_at": "2026-12-05"
     },
     "PdfEditStudio": {
       "version": "1.0.0",
