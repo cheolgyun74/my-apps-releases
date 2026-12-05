@@ -42,6 +42,12 @@
       "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/PdfEditStudio-v1.0.0/PdfEditStudio.exe",
       "notes": "PDF Edit Studio",
       "updated_at": "2026-12-05"
+    },
+    "PhotoSheetStudio": {
+      "version": "1.0.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/PhotoSheetStudio-v1.0.0/PhotoSheetStudio.exe",
+      "notes": "예산군 사진대지 STUDIO",
+      "updated_at": "2026-12-05"
     }
   }
 }
