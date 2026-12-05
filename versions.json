@@ -2,9 +2,9 @@
   "updated_at": "2026-12-05",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.0/DeskSuite.exe",
-      "notes": "자동 업데이트 기능 최초 적용 (TLS 수정)",
+      "version": "1.0.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.1/DeskSuite.exe",
+      "notes": "캘린더 데이터 공유 폴더 지정 기능(📂 캘린더폴더) 추가",
       "updated_at": "2026-12-05"
     },
     "QuickShare": {
