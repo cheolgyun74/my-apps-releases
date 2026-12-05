@@ -21,7 +21,9 @@
     },
     "DualHtmlPreview": {
       "version": "1.0.0",
-      "url": ""
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DualHtmlPreview-v1.0.0/DualHtmlPreview.exe",
+      "notes": "Rust Tauri 듀얼 HTML 미리보기 (3.47MB)",
+      "updated_at": "2026-12-05"
     },
     "DeskRentalForm": {
       "version": "1.0.0",
