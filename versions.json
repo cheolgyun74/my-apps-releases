@@ -15,7 +15,9 @@
     },
     "DeskIconStudio": {
       "version": "1.0.0",
-      "url": ""
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskIconStudio-v1.0.0/DeskIconStudio.exe",
+      "notes": "Rust 초경량 아이콘 스튜디오 (0.64MB)",
+      "updated_at": "2026-12-05"
     },
     "DualHtmlPreview": {
       "version": "1.0.0",
