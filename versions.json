@@ -2,9 +2,9 @@
   "updated_at": "2026-12-05",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.2",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.2/DeskSuite.exe",
-      "notes": "DeskExplorer 좌측 사이드바 White Lineart 3단 카드 디자인(빠른 접근 · 내 PC/드라이브 · 즐겨찾기) 적용",
+      "version": "1.0.3",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.3/DeskSuite.exe",
+      "notes": "패널 헤더 36px 통일, 워크스페이스 프리셋(Alt+1/2/3), DeskClock 슬림 바(접기/펼치기) 적용",
       "updated_at": "2026-12-05"
     },
     "QuickShare": {
