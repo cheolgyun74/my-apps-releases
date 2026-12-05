@@ -27,7 +27,9 @@
     },
     "DeskRentalForm": {
       "version": "1.0.0",
-      "url": ""
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskRentalForm-v1.0.0/DeskRentalForm.exe",
+      "notes": "문예회관 대관문서 자동생성기 Rust 버전 (4.34MB)",
+      "updated_at": "2026-12-05"
     },
     "YesanCalendar": {
       "version": "1.0.0",
