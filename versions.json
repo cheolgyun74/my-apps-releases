@@ -2,9 +2,9 @@
   "updated_at": "2026-12-05",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.1",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.1/DeskSuite.exe",
-      "notes": "캘린더 데이터 공유 폴더 지정 + 안전 종료 후 교체 업데이터 적용",
+      "version": "1.0.2",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.2/DeskSuite.exe",
+      "notes": "DeskExplorer 좌측 사이드바 White Lineart 3단 카드 디자인(빠른 접근 · 내 PC/드라이브 · 즐겨찾기) 적용",
       "updated_at": "2026-12-05"
     },
     "QuickShare": {
