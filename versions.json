@@ -9,7 +9,9 @@
     },
     "QuickShare": {
       "version": "1.0.0",
-      "url": ""
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/QuickShare-v1.0.0/QuickShare.exe",
+      "notes": "Rust 초경량 모바일 QR 자료 송수신 (1.63MB)",
+      "updated_at": "2026-12-05"
     },
     "DeskIconStudio": {
       "version": "1.0.0",
