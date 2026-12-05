@@ -32,9 +32,9 @@
       "updated_at": "2026-12-05"
     },
     "YesanCalendar": {
-      "version": "1.0.1",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.1/YesanCalendar.exe",
-      "notes": "초경량 정적 고대비 스티커 3종 + 일정 로딩 자동 재시도 + 1초 자동 업데이트 기능 추가",
+      "version": "1.0.2",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.2/YesanCalendar.exe",
+      "notes": "Rust 네이티브 초경량 전환 (32MB → ~3MB, 0.1초 즉시 실행) + 정적 고대비 스티커 + 1초 자동 업데이트",
       "updated_at": "2026-12-05"
     },
     "PdfEditStudio": {
