@@ -2,9 +2,9 @@
   "updated_at": "2026-12-05",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.3/DeskSuite.exe",
-      "notes": "패널 헤더 36px 통일, 워크스페이스 프리셋(Alt+1/2/3), DeskClock 슬림 바(접기/펼치기) 적용",
+      "version": "1.0.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.4/DeskSuite.exe",
+      "notes": "일정/파일/집중 모드별 커스텀 크기 조절·저장(집중 모드 시계 폭·높이 조절 포함), 기존 기본배치 일정 모드 자동 승계, 모니터별 프리셋 기억",
       "updated_at": "2026-12-05"
     },
     "QuickShare": {
