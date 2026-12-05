@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-05",
+  "apps": {
+    "DeskSuite": { "version": "1.0.0", "url": "" },
+    "QuickShare": { "version": "1.0.0", "url": "" },
+    "DeskIconStudio": { "version": "1.0.0", "url": "" },
+    "DualHtmlPreview": { "version": "1.0.0", "url": "" },
+    "DeskRentalForm": { "version": "1.0.0", "url": "" },
+    "YesanCalendar": { "version": "1.0.0", "url": "" },
+    "PdfEditStudio": { "version": "1.0.0", "url": "" }
+  }
+}
