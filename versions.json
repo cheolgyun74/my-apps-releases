@@ -2,9 +2,9 @@
   "updated_at": "2026-12-05",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.4",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.4/DeskSuite.exe",
-      "notes": "일정/파일/집중 모드별 커스텀 크기 조절·저장(집중 모드 시계 폭·높이 조절 포함), 기존 기본배치 일정 모드 자동 승계, 모니터별 프리셋 기억",
+      "version": "1.0.5",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.5/DeskSuite.exe",
+      "notes": "공통 뼈대 고정(모드 전환 시 흔들림 제거), Zero-Reflow 초고속 모드 전환 최적화, 직관적 배치 저장 드롭다운 메뉴 적용",
       "updated_at": "2026-12-05"
     },
     "QuickShare": {
