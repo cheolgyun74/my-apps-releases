@@ -54,6 +54,12 @@
       "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/PerformanceReportGenerator-v1.0.0/PerformanceReportGenerator.exe",
       "notes": "예산군문예회관 공연결과보고서 생성기 v3.0",
       "updated_at": "2026-12-05"
+    },
+    "SurveyAnalyzer": {
+      "version": "1.0.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/SurveyAnalyzer-v1.0.0/SurveyAnalyzer.exe",
+      "notes": "예산군문예회관 설문조사 분석기",
+      "updated_at": "2026-12-05"
     }
   }
 }
