@@ -2,9 +2,9 @@
   "updated_at": "2026-12-05",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.6/DeskSuite.exe",
-      "notes": "DeskExplorer 폴더 프리셋 상단 바 직접 노출, 3 집중 모드 배경 완전 가림 및 시계 세로 높이 확대(860x460)",
+      "version": "1.0.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.7/DeskSuite.exe",
+      "notes": "기본 레이아웃 황금 비율(406/275/163) 적용, 사무실 공용 QuickShare 기본 설정(개인 태블릿 프리셋 제거), 설치 마법사(DeskSuite_Setup.exe) 포함",
       "updated_at": "2026-12-05"
     },
     "QuickShare": {
