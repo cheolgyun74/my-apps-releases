@@ -32,9 +32,9 @@
       "updated_at": "2026-12-05"
     },
     "YesanCalendar": {
-      "version": "1.0.7",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.7/YesanCalendar.exe",
-      "notes": "비동기 커스텀 프로토콜 전환(UI 스레드 멈춤 완전 제거) + ─/❐/✕/드래그 0ms 즉각 반응 + 커서 정리",
+      "version": "1.0.8",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.8/YesanCalendar.exe",
+      "notes": "상단 동기화 시간 표시 폭 고정(106px)으로 메뉴 흔들림 완전 해결",
       "updated_at": "2026-12-05"
     },
     "PdfEditStudio": {
