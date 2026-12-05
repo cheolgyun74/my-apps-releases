@@ -32,9 +32,9 @@
       "updated_at": "2026-12-05"
     },
     "YesanCalendar": {
-      "version": "1.0.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.3/YesanCalendar.exe",
-      "notes": "고급 인앱 토스트/업데이트 모달(alert 제거) + 멀티 모니터 좌우 이동/1:1 맞교환 + 데이터 폴더 지정 + 창 위치 기억",
+      "version": "1.0.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.4/YesanCalendar.exe",
+      "notes": "실행 시 무조건 최대화 + 모니터 이동 버튼 [월간/주간] 앞 배치 + 상단 바 정리(테마/데이터폴더 설정 통합, 새 버전 있을 때만 '업데이트 있음' 표시)",
       "updated_at": "2026-12-05"
     },
     "PdfEditStudio": {
