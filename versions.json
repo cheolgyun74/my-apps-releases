@@ -48,6 +48,12 @@
       "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/PhotoSheetStudio-v1.0.0/PhotoSheetStudio.exe",
       "notes": "예산군 사진대지 STUDIO",
       "updated_at": "2026-12-05"
+    },
+    "PerformanceReportGenerator": {
+      "version": "1.0.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/PerformanceReportGenerator-v1.0.0/PerformanceReportGenerator.exe",
+      "notes": "예산군문예회관 공연결과보고서 생성기 v3.0",
+      "updated_at": "2026-12-05"
     }
   }
 }
