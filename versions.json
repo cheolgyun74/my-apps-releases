@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.4",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.4/DeskSuite.exe",
-      "notes": "× 버튼 처음 클릭 시 안 닫히는 현상 수정, DeskExplorer 재시작 시 즐겨찾기·프리셋 초기화 원천 차단 및 .bak 자동 백업 추가",
+      "version": "1.2.5",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.5/DeskSuite.exe",
+      "notes": "QuickShare 드롭 영역 마우스 호버 시 자동 포커스 및 Ctrl+V 붙여넣기 가능 상태 파스텔 블루 하이라이트·배지 표시",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
