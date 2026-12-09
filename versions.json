@@ -60,6 +60,12 @@
       "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/SurveyAnalyzer-v1.0.0/SurveyAnalyzer.exe",
       "notes": "예산군문예회관 설문조사 분석기",
       "updated_at": "2026-12-05"
+    },
+    "DeskPhotoStudio": {
+      "version": "1.5.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.0/DeskPhotoStudio.exe",
+      "notes": "DeskPhoto STUDIO v1.5.0: 영문 리브랜딩, 기본값 설정 시 템플릿 관리창 자동 생략, 기존 다크 기본 테마 적용, 1초 자동 업데이트 탑재",
+      "updated_at": "2026-12-09"
     }
   }
 }
