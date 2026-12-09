@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.1.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.1.0/DeskSuite.exe",
-      "notes": "업데이트·재시작 시 마지막 활성 모드(2 파일 QuickShare+탐색기 등) 자동 복원, 원래 켜져 있던 모니터·창 위치 그대로 열리도록 개선, 공장 초기화 시 모드 구성 복원",
+      "version": "1.1.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.1.1/DeskSuite.exe",
+      "notes": "멀티 모니터·이종 DPI(노트북+외부 모니터) 환경에서 SetWindowPlacement 기반 정확한 원래 모니터 복원 및 시작 직후 좌표 덮어쓰기 방지",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
