@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.0/DeskSuite.exe",
-      "notes": "3 안내 모드(출장·자리비움·현장·회의 등 상태 안내 보드 + 런처 자동 숨김 + 안내판만 보기)",
+      "version": "1.2.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.1/DeskSuite.exe",
+      "notes": "3 안내 모드 시계 상단·안내 하단 16px 밀착 배치, 상태 제목 2배 확대, 안내 화면 화면보호기·모니터 꺼짐 방지",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
