@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.5",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.5/DeskSuite.exe",
-      "notes": "QuickShare 드롭 영역 마우스 호버 시 자동 포커스 및 Ctrl+V 붙여넣기 가능 상태 파스텔 블루 하이라이트·배지 표시",
+      "version": "1.2.6",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.6/DeskSuite.exe",
+      "notes": "DeskShelf 상단 드롭 잠금(🔒 잠금/열림) 버튼 추가 — 기본 잠금으로 실수 드래그 등록 원천 차단(+ 버튼 추가는 항상 가능)",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
