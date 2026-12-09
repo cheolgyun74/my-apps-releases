@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.8/DeskSuite.exe",
-      "notes": "개인 데이터(메모·스티커·할일·책장·런처) 자동 복사 제거, 사무실 직원 배포용 설치 마법사 빌드 지원",
-      "updated_at": "2026-12-05"
+      "version": "1.0.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.9/DeskSuite.exe",
+      "notes": "QuickShare 기본 주소(태블릿 공용) 및 사무실/태블릿 공용 프리셋 정리, 상단 바 부제 삭제 및 [설정] 메뉴(테마 4종 + 캘린더폴더) 통합",
+      "updated_at": "2026-12-09"
     },
     "QuickShare": {
       "version": "1.0.0",
