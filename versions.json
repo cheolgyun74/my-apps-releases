@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.6/DeskSuite.exe",
-      "notes": "DeskShelf 상단 드롭 잠금(🔒 잠금/열림) 버튼 추가 — 기본 잠금으로 실수 드래그 등록 원천 차단(+ 버튼 추가는 항상 가능)",
+      "version": "1.2.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.7/DeskSuite.exe",
+      "notes": "DeskShelf 상단 중복 테마·배경 버튼 및 배경 이미지 UI 제거(전체 테마는 상단 설정에서 통합 제어, 잠금 버튼 시인성 확보)",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
