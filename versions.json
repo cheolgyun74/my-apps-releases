@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.0.9",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.0.9/DeskSuite.exe",
-      "notes": "QuickShare 기본 주소(태블릿 공용) 및 사무실/태블릿 공용 프리셋 정리, 상단 바 부제 삭제 및 [설정] 메뉴(테마 4종 + 캘린더폴더) 통합",
+      "version": "1.1.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.1.0/DeskSuite.exe",
+      "notes": "업데이트·재시작 시 마지막 활성 모드(2 파일 QuickShare+탐색기 등) 자동 복원, 원래 켜져 있던 모니터·창 위치 그대로 열리도록 개선, 공장 초기화 시 모드 구성 복원",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
