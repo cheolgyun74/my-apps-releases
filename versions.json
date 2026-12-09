@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.2",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.2/DeskSuite.exe",
-      "notes": "모니터 1:1 맞교환 시 화면 깜빡임·사라짐 현상 수정(DWM 클로킹·오버레이 제외, SetWindowPlacement 원자적 이동, Z-Order 최상단 보정)",
+      "version": "1.2.3",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.3/DeskSuite.exe",
+      "notes": "DeskExplorer 마우스 드래그 사각형 다중 선택 추가(빈 공간·우측 여백·크기/날짜 열 드래그 선택 + 자동 스크롤, 아이콘·파일명 드래그 이동/복사)",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
