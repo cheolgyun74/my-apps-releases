@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.8/DeskSuite.exe",
-      "notes": "3 안내 모드: ▶ 안내 시작(시간 자동 초기화), 카드 중앙 정렬, ✏ 편집 열기 우측 하단 이동, 복귀 예정 +10/+30/+1시간 연속 누적, 프리셋 정비(출장·자리비움·공연업무·교육·집중업무·직접입력)",
+      "version": "1.2.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.9/DeskSuite.exe",
+      "notes": "3 안내 모드 안1 디자인(2~3글자 자간 확장·좌우 장식 라인·영문 서브 라벨) 및 직접 입력 맞춤 상태 수정 저장·삭제 기능 추가",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
