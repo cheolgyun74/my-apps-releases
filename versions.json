@@ -2,9 +2,9 @@
   "updated_at": "2026-12-09",
   "apps": {
     "DeskSuite": {
-      "version": "1.2.1",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.1/DeskSuite.exe",
-      "notes": "3 안내 모드 시계 상단·안내 하단 16px 밀착 배치, 상태 제목 2배 확대, 안내 화면 화면보호기·모니터 꺼짐 방지",
+      "version": "1.2.2",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.2.2/DeskSuite.exe",
+      "notes": "모니터 1:1 맞교환 시 화면 깜빡임·사라짐 현상 수정(DWM 클로킹·오버레이 제외, SetWindowPlacement 원자적 이동, Z-Order 최상단 보정)",
       "updated_at": "2026-12-09"
     },
     "QuickShare": {
