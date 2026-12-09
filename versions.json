@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.0/DeskPhotoStudio.exe",
-      "notes": "DeskPhoto STUDIO v1.5.0: 영문 리브랜딩, 기본값 설정 시 템플릿 관리창 자동 생략, 기존 다크 기본 테마 적용, 1초 자동 업데이트 탑재",
+      "version": "1.5.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.1/DeskPhotoStudio.exe",
+      "notes": "v1.5.1: 상단 로고 및 크레딧 삭제, 네이티브 타이틀바 제거(프레임리스) 및 상단 헤더 우측 창 제어 버튼(— □ ×) 통합",
       "updated_at": "2026-12-09"
     }
   }
