@@ -2,9 +2,9 @@
   "updated_at": "2026-12-12",
   "apps": {
     "DeskSuite": {
-      "version": "1.4.1",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.4.1/DeskSuite.exe",
-      "notes": "v1.4.1: 3 안내 전체화면 시 하단 작업표시줄·여백 노출 완전 제거 (Win32 모니터 전체 영역 최상단 풀스크린 + 순수 블랙 고정 배경)",
+      "version": "1.4.2",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.4.2/DeskSuite.exe",
+      "notes": "DeskExplorer 자동 새로고침 안정화(트레이 숨김 중 변경 보관·창 복귀 차분 동기화·공유폴더 보완) 및 Windows 10 안내 전체화면 상단·우측 1px 테두리선 제거",
       "updated_at": "2026-12-12"
     },
     "QuickShare": {
