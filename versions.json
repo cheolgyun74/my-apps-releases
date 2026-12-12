@@ -68,9 +68,9 @@
       "updated_at": "2026-12-09"
     },
     "YesanCalendarAndroid": {
-      "version": "1.0.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendarAndroid-v1.0.3/YesanCalendarAndroid-v1.0.3.apk",
-      "notes": "가독성 확대(글자크기 3단계), 개인 캘린더 ID 스마트 붙여넣기, 고정 서명 키스토어 및 인앱 자동 업데이트 적용",
+      "version": "1.0.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendarAndroid-v1.0.4/YesanCalendarAndroid-v1.0.4.apk",
+      "notes": "부드러운 손가락 추적 스와이프 및 자연스러운 달력 페이지 전환 애니메이션 적용",
       "updated_at": "2026-12-12"
     }
   }
