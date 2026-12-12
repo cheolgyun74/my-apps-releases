@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" id="meta-theme-color" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="예산 캘린더" />
+  <title>예산군문예회관 업무 캘린더</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon-calendar.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <script type="module" crossorigin src="./assets/index-vf6FttVx.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DxmQCXQO.css">
+</head>
+<body data-theme="dark_oled" data-font-size="large">
+  <div class="app-shell">
+    <!-- ==================== 1줄 초슬림 상단 헤더바 ==================== -->
+    <header class="top-header">
+      <div class="header-left">
+        <button id="btn-open-drawer" type="button" class="icon-btn" aria-label="메뉴 열기">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <button id="btn-month-title" type="button" class="month-title-btn" aria-label="연월 선택">
+          <span id="header-month-label">12월</span>
+          <span id="header-year-sub" class="month-title-year hidden"></span>
+        </button>
+      </div>
+      <div class="header-right">
+        <button id="btn-quick-add-event" type="button" class="icon-btn" aria-label="새 일정 등록" title="새 일정 등록">
+          <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </button>
+        <button id="btn-open-search" type="button" class="icon-btn" aria-label="일정 검색" title="스마트 검색">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7.5"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button id="btn-go-today" type="button" class="icon-btn" aria-label="오늘로 이동" title="오늘">
+          <span id="header-today-num" class="today-square-icon">12</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 필터/인증 상태 안내 슬림 스트립 -->
+    <div id="status-strip" class="status-strip hidden">
+      <span id="status-strip-text"></span>
+      <button id="status-strip-btn" type="button"></button>
+    </div>
+
+    <!-- ==================== 메인 캘린더 뷰포트 ==================== -->
+    <main id="calendar-viewport" class="calendar-viewport">
+      <div id="ptr-indicator" class="ptr-indicator">
+        <span>🔄</span>
+        <span id="ptr-text">구글 캘린더 동기화 중...</span>
+      </div>
+      <div id="calendar-stage" class="calendar-stage"></div>
+    </main>
+
+    <!-- ==================== 하단 플로팅 빠른 추가 캡슐 ==================== -->
+    <div id="floating-add-bar" class="floating-add-bar">
+      <button id="btn-fab-day-sheet" type="button" class="fab-date-btn">12월 12일에 추가</button>
+      <button id="btn-fab-add-event" type="button" class="fab-plus-btn" aria-label="새 일정 추가">
+        <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 삼선(≡) 슬라이드 드로어 (이미지 2 구조) ==================== -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-label="캘린더 메뉴">
+    <div class="drawer-top">
+      <div class="drawer-brand">
+        <img src="./icon-calendar.svg" alt="달력 아이콘" />
+        <div style="min-width:0;">
+          <div id="drawer-app-title" class="drawer-brand-title">예산군문예회관</div>
+          <div class="drawer-brand-sub">
+            <span id="drawer-sync-dot" class="sync-dot"></span>
+            <span id="drawer-sync-label">동기화 대기</span>
+          </div>
+        </div>
+      </div>
+      <button id="btn-open-settings" type="button" class="icon-btn" aria-label="설정" title="설정">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-scroll">
+      <!-- 섹션 1: 뷰 전환 (년 / 월+옵션 / 주 / 일 / 일정) -->
+      <div class="drawer-view-group">
+        <button type="button" class="drawer-view-item" data-view="year">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+          <span>년</span>
+        </button>
+
+        <div id="drawer-month-card" class="drawer-month-card active">
+          <button type="button" class="drawer-view-item" data-view="month">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><rect x="7" y="13" width="4" height="4" rx="0.8" fill="currentColor" stroke="none"/></svg>
+            <span>월</span>
+          </button>
+          <div class="drawer-sub-toggles">
+            <button type="button" id="toggle-opt-stickers" class="drawer-check-row">
+              <span class="circle-chk checked" id="chk-opt-stickers"></span>
+              <span>달력 스티커 표시</span>
+            </button>
+            <button type="button" id="toggle-opt-lunar" class="drawer-check-row">
+              <span class="circle-chk checked" id="chk-opt-lunar"></span>
+              <span>음력 · 주차 표시</span>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" class="drawer-view-item" data-view="week">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="7" y1="15" x2="17" y2="15"/></svg>
+          <span>주</span>
+        </button>
+
+        <button type="button" class="drawer-view-item" data-view="day">
+          <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><circle cx="12" cy="15.5" r="2" fill="currentColor" stroke="none"/></svg>
+          <span>일</span>
+        </button>
+
+        <button type="button" class="drawer-view-item" data-view="agenda">
+          <svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1.2" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg>
+          <span>일정</span>
+        </button>
+      </div>
+
+      <hr class="drawer-divider" />
+
+      <!-- 섹션 2: 월간 엑셀 출력 -->
+      <div>
+        <button type="button" id="btn-drawer-excel" class="drawer-tool-btn">
+          <span class="drawer-tool-left"><span>📊</span><span>월간 엑셀(.xlsx) 내보내기</span></span>
+        </button>
+      </div>
+
+      <hr class="drawer-divider" />
+
+      <!-- 섹션 3: 예산군문예회관 공용 캘린더 + 10대 카테고리 아코디언 -->
+      <div id="acc-public-cal" class="drawer-acc-section">
+        <button type="button" class="drawer-acc-header" data-acc="acc-public-cal">
+          <span class="drawer-acc-left">
+            <span class="acc-avatar" style="background:#2563eb; color:#ffffff;">🏛️</span>
+            <span style="min-width:0;">
+              <span class="acc-title" style="display:block;">예산군문예회관 공용</span>
+              <span id="drawer-public-sub" class="acc-sub">업무 카테고리 필터</span>
+            </span>
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+        </button>
+        <div id="drawer-category-list" class="drawer-acc-body"></div>
+      </div>
+
+      <hr class="drawer-divider" />
+
+      <!-- 섹션 4: Google / 내 개인 캘린더 아코디언 -->
+      <div id="acc-personal-cal" class="drawer-acc-section">
+        <button type="button" class="drawer-acc-header" data-acc="acc-personal-cal">
+          <span class="drawer-acc-left">
+            <span class="acc-avatar" style="background:#ffffff; color:#4285f4; font-weight:900;">G</span>
+            <span style="min-width:0;">
+              <span class="acc-title" style="display:block;">내 개인 캘린더</span>
+              <span id="drawer-personal-sub" class="acc-sub">미연동 · 설정에서 연결</span>
+            </span>
+          </span>
+          <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+        </button>
+        <div class="drawer-acc-body">
+          <button type="button" id="toggle-personal-cal" class="drawer-check-row">
+            <span class="circle-chk checked light-tick" id="chk-personal-cal" style="--chk-color:#a855f7;"></span>
+            <span id="drawer-personal-label">🔒 개인 일정 표시</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 드로어 하단: 글자 크기 3단계 + 5종 테마 전환 + 수동 동기화 -->
+    <div class="drawer-footer">
+      <div class="drawer-theme-row" id="drawer-fontsize-row">
+        <span style="font-size:11px; color:var(--drawer-dim-override, var(--text-dim)); white-space:nowrap; margin-right:2px;">글자</span>
+        <button type="button" class="theme-pill-btn" data-fs-val="normal">보통</button>
+        <button type="button" class="theme-pill-btn active" data-fs-val="large">크게</button>
+        <button type="button" class="theme-pill-btn" data-fs-val="xlarge">아주크게</button>
+      </div>
+      <div class="drawer-theme-row" id="drawer-theme-row">
+        <button type="button" class="theme-pill-btn active" data-theme-val="dark_oled">올블랙</button>
+        <button type="button" class="theme-pill-btn" data-theme-val="line_light">화이트</button>
+        <button type="button" class="theme-pill-btn" data-theme-val="line">블랙선</button>
+        <button type="button" class="theme-pill-btn" data-theme-val="glass">글래스</button>
+        <button type="button" class="theme-pill-btn" data-theme-val="twotone">투톤</button>
+      </div>
+      <div class="drawer-sync-row">
+        <span id="drawer-version-text">v1.0.0</span>
+        <div style="display:flex; gap:6px;">
+          <button type="button" id="btn-drawer-update" class="mini-action-btn hidden">⬆ 업데이트</button>
+          <button type="button" id="btn-drawer-sync" class="mini-action-btn">🔄 지금 동기화</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==================== 바텀시트 1: 선택 날짜 통합 패널 ==================== -->
+  <div id="modal-day-sheet" class="modal-overlay hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <div>
+          <h3 id="day-sheet-title" class="sheet-title">12월 12일 (토)</h3>
+          <div id="day-sheet-sub" style="font-size:12px; color:var(--text-dim); margin-top:2px;"></div>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button type="button" id="btn-day-add-sticker" class="btn" style="padding:7px 10px; font-size:12px;">📌 스티커</button>
+          <button type="button" id="btn-day-add-event" class="btn btn-primary" style="padding:7px 11px; font-size:12px;">＋ 일정</button>
+        </div>
+      </div>
+      <div class="sheet-body">
+        <!-- 일정 목록 -->
+        <div class="section-card">
+          <div class="section-card-hdr">
+            <span>📅 등록된 일정</span>
+            <span id="day-events-count" style="font-size:11.5px; color:var(--text-dim);">0건</span>
+          </div>
+          <div id="day-events-list"></div>
+        </div>
+
+        <!-- 달력 스티커 -->
+        <div class="section-card" style="margin-bottom:0;">
+          <div class="section-card-hdr">
+            <span>📌 달력 포스트잇 스티커 (내 기기 전용)</span>
+            <button type="button" id="btn-day-sticker-inline" class="mini-action-btn">+ 붙이기</button>
+          </div>
+          <div id="day-stickers-list"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 풀스크린 모달 2: 일정 등록 / 수정 ==================== -->
+  <div id="modal-event-form" class="full-modal hidden">
+    <div class="sheet-header" style="padding-top:12px;">
+      <button type="button" id="btn-close-event-form" class="btn" style="padding:6px 12px;">취소</button>
+      <h3 id="event-form-title" class="sheet-title" style="font-size:16px;">새 일정 등록</h3>
+      <button type="submit" form="event-form" class="btn btn-primary" style="padding:6px 14px;">저장</button>
+    </div>
+    <div class="sheet-body">
+      <form id="event-form">
+        <input type="hidden" id="ev-id" />
+
+        <div id="ev-target-group" class="form-group hidden">
+          <label class="form-label">저장 캘린더 선택</label>
+          <div class="seg-switch">
+            <button type="button" class="seg-btn active" data-target="shared">🏛️ 문예회관 공용</button>
+            <button type="button" class="seg-btn" data-target="personal">🔒 내 개인 캘린더</button>
+          </div>
+        </div>
+
+        <div id="ev-cat-group" class="form-group">
+          <label class="form-label">구분 (업무 카테고리) *</label>
+          <div id="ev-cat-grid" class="cat-chip-grid"></div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">행사 / 일정명 *</label>
+          <input type="text" id="ev-title" class="form-input" placeholder="예: 무대 조명 정기 점검" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" required />
+          <label style="display:flex; align-items:center; gap:8px; margin-top:8px; font-size:12.5px; color:var(--text-sub); cursor:pointer;">
+            <input type="checkbox" id="ev-exclude-badge" style="width:16px; height:16px; accent-color:#38bdf8;" />
+            <span>👑 작성자 뱃지 제외 (공식 대관/기획 원본 제목 저장)</span>
+          </label>
+        </div>
+
+        <div class="form-group">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+            <label class="form-label" style="margin:0;">일시</label>
+            <label style="display:inline-flex; align-items:center; gap:6px; font-size:12.5px; color:var(--text-sub); cursor:pointer;">
+              <input type="checkbox" id="ev-allday" checked style="width:16px; height:16px; accent-color:#38bdf8;" />
+              <span>종일 일정</span>
+            </label>
+          </div>
+          <div class="grid-2">
+            <input type="date" id="ev-start-date" class="form-input" required />
+            <input type="date" id="ev-end-date" class="form-input" required />
+          </div>
+          <div id="ev-time-row" class="grid-2 hidden" style="margin-top:8px;">
+            <input type="time" id="ev-start-time" class="form-input" value="09:00" />
+            <input type="time" id="ev-end-time" class="form-input" value="18:00" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">장소 / 시설</label>
+          <input type="text" id="ev-location" class="form-input" placeholder="예: 대공연장, 전시실, 문예회관" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">상세 내용 / 비고</label>
+          <textarea id="ev-desc" class="form-textarea" rows="4" placeholder="작업 내용, 연락처, 참고 사항 등을 입력하세요..." spellcheck="false" autocorrect="off" autocapitalize="off"></textarea>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== 바텀시트 3: 일정 상세 보기 ==================== -->
+  <div id="modal-event-detail" class="modal-overlay hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <div style="display:flex; align-items:center; gap:7px;">
+          <span id="detail-cat-pill" class="agenda-cat-pill">대관</span>
+          <span id="detail-author-pill" class="agenda-cat-pill hidden">(김)</span>
+        </div>
+        <button type="button" id="btn-close-detail" class="icon-btn" style="width:34px; height:34px;">✕</button>
+      </div>
+      <div class="sheet-body">
+        <h2 id="detail-title" style="font-size:18px; font-weight:800; margin:0 0 12px 0; line-height:1.4;"></h2>
+        <div class="section-card">
+          <div style="font-size:11.5px; color:var(--text-dim); margin-bottom:3px;">일시</div>
+          <div id="detail-datetime" style="font-size:14px; font-weight:700;"></div>
+          <div id="detail-location-wrap" class="hidden" style="margin-top:8px;">
+            <div style="font-size:11.5px; color:var(--text-dim); margin-bottom:2px;">장소</div>
+            <div id="detail-location" style="font-size:13.5px; font-weight:600;"></div>
+          </div>
+        </div>
+        <div id="detail-rental-warn" class="hidden" style="background:rgba(245,158,11,0.16); border:1px solid rgba(245,158,11,0.45); color:#fbbf24; padding:10px 12px; border-radius:10px; font-size:12px; font-weight:600; margin-bottom:12px;">
+          ⚠️ 대관시스템에서 자동 연동된 공식 일정입니다.
+        </div>
+        <div class="section-card">
+          <div style="font-size:11.5px; color:var(--text-dim); margin-bottom:5px;">상세 내용 및 비고</div>
+          <div id="detail-desc" style="font-size:13.5px; line-height:1.65; white-space:pre-wrap; word-break:break-word;"></div>
+        </div>
+        <div style="display:flex; gap:8px; margin-top:14px;">
+          <button type="button" id="btn-detail-delete" class="btn btn-danger" style="flex:1;">🗑️ 삭제</button>
+          <button type="button" id="btn-detail-edit" class="btn btn-primary" style="flex:2;">✏️ 일정 수정</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 바텀시트 4: 달력 포스트잇 스티커 등록/수정 ==================== -->
+  <div id="modal-sticker" class="modal-overlay hidden">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <h3 id="sticker-modal-title" class="sheet-title">📌 달력 스티커 붙이기</h3>
+        <button type="button" id="btn-close-sticker" class="icon-btn" style="width:34px; height:34px;">✕</button>
+      </div>
+      <div class="sheet-body">
+        <form id="sticker-form">
+          <input type="hidden" id="stk-id" />
+          <div class="form-group">
+            <label class="form-label">부착 날짜 *</label>
+            <input type="date" id="stk-date" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">색상 프리셋</label>
+            <div id="stk-preset-grid" class="sticker-preset-grid">
+              <button type="button" class="sticker-preset-btn stk-yellow selected" data-color="yellow" data-icon="📌">📌 노랑 (체크/마감)</button>
+              <button type="button" class="sticker-preset-btn stk-red" data-color="red" data-icon="🔥">🔥 빨강 (긴급/중요)</button>
+              <button type="button" class="sticker-preset-btn stk-blue" data-color="blue" data-icon="⭐">⭐ 파랑 (핵심업무)</button>
+              <button type="button" class="sticker-preset-btn stk-green" data-color="green" data-icon="✅">✅ 초록 (확인/완료)</button>
+              <button type="button" class="sticker-preset-btn stk-purple" data-color="purple" data-icon="💡">💡 보라 (기억/참고)</button>
+              <button type="button" class="sticker-preset-btn stk-orange" data-color="orange" data-icon="⚠️">⚠️ 주황 (주의/점검)</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">아이콘</label>
+            <div id="stk-icon-row" class="sticker-icon-row">
+              <button type="button" class="sticker-icon-btn selected" data-icon="📌">📌</button>
+              <button type="button" class="sticker-icon-btn" data-icon="🔥">🔥</button>
+              <button type="button" class="sticker-icon-btn" data-icon="⭐">⭐</button>
+              <button type="button" class="sticker-icon-btn" data-icon="🚨">🚨</button>
+              <button type="button" class="sticker-icon-btn" data-icon="✅">✅</button>
+              <button type="button" class="sticker-icon-btn" data-icon="💡">💡</button>
+              <button type="button" class="sticker-icon-btn" data-icon="⚠️">⚠️</button>
+              <button type="button" class="sticker-icon-btn" data-icon="📞">📞</button>
+              <button type="button" class="sticker-icon-btn" data-icon="💰">💰</button>
+              <button type="button" class="sticker-icon-btn" data-icon="🎉">🎉</button>
+            </div>
+          </div>
+          <div class="grid-2 form-group">
+            <div>
+              <label class="form-label">표시 줄 수</label>
+              <div class="seg-switch" id="stk-lines-switch">
+                <button type="button" class="seg-btn active" data-lines="1">1줄</button>
+                <button type="button" class="seg-btn" data-lines="2">2줄</button>
+              </div>
+            </div>
+            <div>
+              <label class="form-label">강조 스타일</label>
+              <select id="stk-effect" class="form-select" style="padding:9px 10px;">
+                <option value="none">기본 (차분함)</option>
+                <option value="shimmer">📌 굵은강조 (포인트바)</option>
+                <option value="pulse">🚨 고대비 (긴급반전)</option>
+                <option value="aurora">🌈 그라데이션</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">강조 문구 *</label>
+            <input type="text" id="stk-text" class="form-input" maxlength="60" placeholder="예: 고지서 발급 마감!, 예매오픈 9시" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" required />
+          </div>
+          <div style="display:flex; gap:8px; margin-top:12px;">
+            <button type="button" id="btn-stk-delete" class="btn btn-danger hidden" style="flex:1;">🗑️ 삭제</button>
+            <button type="submit" class="btn btn-primary" style="flex:2;">📌 달력에 붙이기</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 풀스크린 모달 5: 스마트 통합 검색 ==================== -->
+  <div id="modal-search" class="full-modal hidden">
+    <div class="sheet-header" style="padding-top:10px; gap:8px;">
+      <button type="button" id="btn-close-search" class="icon-btn" style="width:38px; height:38px;">←</button>
+      <input type="search" id="search-input" class="form-input" placeholder="행사명, 대관명, 담당자 검색 (과거 3년~미래 2년)" style="flex:1; padding:10px 12px;" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" />
+      <button type="button" id="btn-clear-search" class="icon-btn hidden" style="width:36px; height:36px;">✕</button>
+    </div>
+    <div style="padding:8px 16px; font-size:12px; color:var(--text-dim); border-bottom:1px solid var(--border-subtle); display:flex; justify-content:space-between;">
+      <span id="search-status">검색어를 입력하면 구글 캘린더 전체 이력을 검색합니다.</span>
+      <span id="search-count" style="font-weight:800; color:var(--accent-blue);">0건</span>
+    </div>
+    <div id="search-results" class="sheet-body"></div>
+  </div>
+
+  <!-- ==================== 풀스크린 모달 6: 설정 (프로필 · 인증 · 고급 PIN · 백업) ==================== -->
+  <div id="modal-settings" class="full-modal hidden">
+    <div class="sheet-header" style="padding-top:10px;">
+      <h3 class="sheet-title">⚙️ 설정</h3>
+      <button type="button" id="btn-close-settings" class="icon-btn" style="width:36px; height:36px;">✕</button>
+    </div>
+    <div style="padding:10px 16px 4px 16px;">
+      <div class="seg-switch" id="settings-tab-switch" style="grid-template-columns: repeat(3, 1fr);">
+        <button type="button" class="seg-btn active" data-stab="basic">프로필</button>
+        <button type="button" class="seg-btn" data-stab="auth">구글 연동</button>
+        <button type="button" class="seg-btn" data-stab="advanced">고급 · 백업</button>
+      </div>
+    </div>
+    <div class="sheet-body">
+      <!-- 탭 1: 기본 프로필 -->
+      <div id="stab-basic">
+        <div class="section-card">
+          <div class="section-card-hdr"><span>👤 작성자 프로필 (달력 (성) 뱃지 표시)</span></div>
+          <div class="grid-2 form-group">
+            <div>
+              <label class="form-label">성 (1~2자)</label>
+              <input type="text" id="prof-family" class="form-input" placeholder="김" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" />
+            </div>
+            <div>
+              <label class="form-label">이름</label>
+              <input type="text" id="prof-name" class="form-input" placeholder="철수" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">직급</label>
+            <input type="text" id="prof-position" class="form-input" placeholder="주무관" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">내 작성자 뱃지 색상</label>
+            <div id="prof-palette" class="palette-grid"></div>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; padding:10px; border-radius:10px; background:var(--surface-input);">
+            <span id="prof-preview-badge" style="width:32px; height:32px; border-radius:50%; background:#3f51b5; color:#fff; font-weight:800; display:inline-flex; align-items:center; justify-content:center;">김</span>
+            <div>
+              <div id="prof-preview-name" style="font-size:13.5px; font-weight:800;">김철수 주무관</div>
+              <div id="prof-preview-ex" style="font-size:11.5px; color:var(--text-dim);">달력 표기: (김) [수리수선] 점검</div>
+            </div>
+          </div>
+        </div>
+        <button type="button" id="btn-save-profile" class="btn btn-primary" style="width:100%;">프로필 저장</button>
+      </div>
+
+      <!-- 탭 2: 구글 캘린더 연동 (기본 자동 내장 + 개인 캘린더 + 고급 교체) -->
+      <div id="stab-auth" class="hidden">
+        <div class="section-card">
+          <div class="section-card-hdr">
+            <span>🏛️ 예산군문예회관 공용 캘린더 연동</span>
+            <span id="auth-mode-badge" style="font-size:11px; color:#22c55e;">자동 연결됨</span>
+          </div>
+          <div id="auth-status-desc" style="font-size:12.5px; color:var(--text-sub); line-height:1.55; margin-bottom:10px; white-space:pre-line;"></div>
+          <div style="display:flex; gap:8px;">
+            <button type="button" id="btn-test-sync-now" class="btn btn-primary" style="flex:1;">🔄 지금 동기화</button>
+            <button type="button" id="btn-restore-default-auth" class="btn hidden">🏛️ 기본 API 복원</button>
+          </div>
+        </div>
+
+        <!-- 개인 캘린더 연결 (선택) -->
+        <div class="section-card">
+          <div class="section-card-hdr"><span>🔒 내 개인 캘린더 함께 보기 (선택)</span></div>
+          <p style="font-size:12px; color:var(--text-dim); margin:0 0 8px 0; line-height:1.5;">
+            PC 버전과 동일하게 본인 개인 구글 캘린더를 공용 계정에 공유한 뒤 이메일을 입력하면 이 폰에서만 비공개로 함께 표시됩니다.
+          </p>
+          <div class="form-group">
+            <label class="form-label">개인 구글 이메일 또는 캘린더 ID</label>
+            <div style="display:flex; gap:6px; align-items:center;">
+              <input type="text" id="input-personal-cal-id" class="form-input" inputmode="email" autocomplete="off" spellcheck="false" autocorrect="off" autocapitalize="off" placeholder="myname@gmail.com 또는 캘린더 ID 붙여넣기" style="flex:1;" />
+              <button type="button" id="btn-clear-personal-cal" class="btn" style="padding:10px 10px; flex-shrink:0;" title="입력 지우기">✕</button>
+              <button type="button" id="btn-paste-personal-cal" class="btn" style="padding:10px 10px; flex-shrink:0;" title="클립보드에서 ID만 자동 붙여넣기">📋</button>
+            </div>
+            <div style="font-size:11px; color:var(--text-dim); margin-top:5px;">💡 주소 전체나 <code>@group.calendar.google.com</code> 문구를 붙여넣어도 캘린더 ID만 자동 추출됩니다.</div>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button type="button" id="btn-test-personal-cal" class="btn" style="flex:1;">연결 테스트</button>
+            <button type="button" id="btn-save-personal-cal" class="btn btn-primary" style="flex:1;">저장</button>
+          </div>
+          <div id="personal-test-msg" style="font-size:12px; margin-top:8px; color:var(--text-sub); white-space:pre-line;"></div>
+        </div>
+
+        <!-- 타 부서 / 커스텀 API 교체 (접이식 고급 영역) -->
+        <details class="section-card">
+          <summary style="cursor:pointer; font-size:13px; font-weight:800; color:var(--text-sub); list-style:none; display:flex; align-items:center; justify-content:space-between;">
+            <span>🔧 타 부서 · 커스텀 API 키 교체 (선택)</span>
+            <span style="font-size:11px; color:var(--text-dim);">펼치기 ▾</span>
+          </summary>
+          <div style="margin-top:12px;">
+            <div style="font-size:12px; font-weight:700; color:var(--text-sub); margin-bottom:6px;">PC token.json 파일로 교체</div>
+            <input type="file" id="input-token-file" accept=".json,application/json" class="hidden" />
+            <button type="button" id="btn-pick-token-file" class="btn" style="width:100%; margin-bottom:8px;">📂 token.json 파일 선택</button>
+            <textarea id="input-token-paste" class="form-textarea" rows="3" placeholder="또는 token.json 내용을 붙여넣으세요..."></textarea>
+            <button type="button" id="btn-apply-token-paste" class="btn btn-primary" style="width:100%; margin-top:8px;">token.json 적용</button>
+
+            <hr class="drawer-divider" style="margin:14px 0;" />
+
+            <div style="font-size:12px; font-weight:700; color:var(--text-sub); margin-bottom:6px;">Google 계정 직접 로그인 (OAuth 2.0)</div>
+            <div class="form-group">
+              <input type="text" id="oauth-client-id" class="form-input" placeholder="OAuth 클라이언트 ID (xxxx.apps.googleusercontent.com)" />
+            </div>
+            <div style="display:flex; gap:8px;">
+              <button type="button" id="btn-google-oauth-login" class="btn" style="flex:1;">Google 로그인</button>
+              <button type="button" id="btn-auth-logout" class="btn btn-danger">연결 해제</button>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- 탭 3: 고급 설정 (PIN 0232) & 백업 -->
+      <div id="stab-advanced" class="hidden">
+        <div class="section-card">
+          <div class="section-card-hdr">
+            <span>🔐 부서 · 공용 캘린더 고급 설정</span>
+            <span id="adv-lock-badge" style="font-size:11px; color:#f59e0b;">잠김</span>
+          </div>
+          <div id="adv-lock-box">
+            <div style="display:flex; gap:8px;">
+              <input type="password" id="input-adv-pin" class="form-input" inputmode="numeric" maxlength="6" placeholder="관리자 PIN 입력 (4자리)" />
+              <button type="button" id="btn-unlock-adv" class="btn btn-primary" style="flex-shrink:0;">잠금 해제</button>
+            </div>
+          </div>
+          <div id="adv-unlock-box" class="hidden">
+            <div class="form-group">
+              <label class="form-label">앱 / 기관 제목</label>
+              <input type="text" id="input-app-title" class="form-input" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">공용 구글 캘린더 ID</label>
+              <input type="text" id="input-public-cal-id" class="form-input" />
+            </div>
+            <div style="display:flex; gap:8px;">
+              <button type="button" id="btn-reset-default-cal" class="btn" style="flex:1;">문예회관 기본값</button>
+              <button type="button" id="btn-save-advanced" class="btn btn-primary" style="flex:1;">저장</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-card">
+          <div class="section-card-hdr"><span>💾 로컬 데이터 백업 · 복원 (프로필·스티커·설정)</span></div>
+          <div style="display:flex; gap:8px;">
+            <button type="button" id="btn-backup-export" class="btn" style="flex:1;">📤 JSON 백업</button>
+            <button type="button" id="btn-backup-import" class="btn" style="flex:1;">📥 JSON 복원</button>
+          </div>
+          <input type="file" id="input-backup-file" accept=".json,application/json" class="hidden" />
+        </div>
+
+        <div class="section-card">
+          <div class="section-card-hdr">
+            <span>⬆️ 앱 자동 업데이트</span>
+            <span id="settings-app-version" style="font-size:11.5px; color:var(--accent-blue); font-weight:700;">v1.0.2</span>
+          </div>
+          <p id="settings-update-status" style="font-size:12px; color:var(--text-dim); margin:0 0 8px 0;">최신 버전이 출시되면 앱 내에서 바로 다운로드해 설정 유지한 채 업데이트할 수 있습니다.</p>
+          <button type="button" id="btn-check-update-manual" class="btn btn-primary" style="width:100%;">🔄 지금 업데이트 확인</button>
+        </div>
+
+        <div class="section-card">
+          <div class="section-card-hdr"><span>🧪 미리보기 / 데모 데이터</span></div>
+          <p style="font-size:12px; color:var(--text-dim); margin:0 0 8px 0;">구글 인증 전에도 화면과 기능을 체험할 수 있는 샘플 일정 토글입니다.</p>
+          <button type="button" id="btn-toggle-demo" class="btn" style="width:100%;">샘플 일정 불러오기 / 지우기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 빠른 연/월 선택 피커 ==================== -->
+  <div id="modal-ym-picker" class="modal-overlay center hidden">
+    <div class="ym-picker-card">
+      <div style="display:flex; align-items:center; justify-content:space-between;">
+        <button type="button" id="ym-prev-year" class="icon-btn">◀</button>
+        <strong id="ym-year-label" style="font-size:18px; font-weight:800;">2026년</strong>
+        <button type="button" id="ym-next-year" class="icon-btn">▶</button>
+      </div>
+      <div id="ym-month-grid" class="ym-month-grid"></div>
+      <button type="button" id="ym-close-btn" class="btn" style="width:100%; margin-top:12px;">닫기</button>
+    </div>
+  </div>
+
+  <!-- 아이폰 Safari 홈 화면 앱 설치 안내 배너 (iOS Safari 일반 브라우저 접속 시에만 자동 표시) -->
+  <div id="ios-install-banner" class="ios-install-banner hidden">
+    <img src="./apple-touch-icon.png" alt="예산 캘린더 아이콘" />
+    <div class="ios-install-body">
+      <div class="ios-install-title">아이폰 앱으로 설치하기 (10초)</div>
+      <div>Safari 하단 <b>공유(□↑)</b> → <b>홈 화면에 추가</b>를 누르면 달력 아이콘·전체화면 앱으로 바로 쓰실 수 있어요.</div>
+    </div>
+    <button type="button" id="btn-close-ios-banner" class="ios-install-close" aria-label="안내 닫기">✕</button>
+  </div>
+
+  <!-- 토스트 -->
+  <div id="toast-box" class="toast-box"></div>
+
+</body>
+</html>
