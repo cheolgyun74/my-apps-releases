@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <!-- Calendar Body -->
+  <g filter="url(#cardShadow)">
+    <rect x="56" y="76" width="400" height="388" rx="68" fill="#ffffff"/>
+    <path d="M124 76 H388 A68 68 0 0 1 456 144 V188 H56 V144 A68 68 0 0 1 124 76 Z" fill="url(#hdrGrad)"/>
+    <rect x="56" y="76" width="400" height="388" rx="68" fill="none" stroke="#e2e8f0" stroke-width="6"/>
+  </g>
+  <!-- Ring Holes -->
+  <circle cx="152" cy="128" r="18" fill="#1e3a8a" opacity="0.72"/>
+  <circle cx="360" cy="128" r="18" fill="#1e3a8a" opacity="0.72"/>
+  <!-- Top Rings -->
+  <rect x="139" y="42" width="26" height="92" rx="13" fill="url(#ringGrad)" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="347" y="42" width="26" height="92" rx="13" fill="url(#ringGrad)" stroke="#94a3b8" stroke-width="4"/>
+  <!-- Three White Dots on Header -->
+  <circle cx="232" cy="136" r="6" fill="#ffffff" opacity="0.92"/>
+  <circle cx="256" cy="136" r="6" fill="#ffffff" opacity="0.92"/>
+  <circle cx="280" cy="136" r="6" fill="#ffffff" opacity="0.92"/>
+  <!-- Day Number 31 -->
+  <text x="256" y="366" text-anchor="middle" font-family="Pretendard, 'Segoe UI', Roboto, Arial, sans-serif" font-size="188" font-weight="800" fill="#182234" letter-spacing="-6">31</text>
+  <!-- 4 Category Color Dots -->
+  <circle cx="211" cy="416" r="10.5" fill="#ef4444"/>
+  <circle cx="241" cy="416" r="10.5" fill="#3f51b5"/>
+  <circle cx="271" cy="416" r="10.5" fill="#00897b"/>
+  <circle cx="301" cy="416" r="10.5" fill="#9333ea"/>
+</svg>
