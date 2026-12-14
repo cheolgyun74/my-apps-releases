@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-14",
   "apps": {
     "DeskSuite": {
       "version": "1.4.2",
@@ -68,10 +68,10 @@
       "updated_at": "2026-12-09"
     },
     "YesanCalendarAndroid": {
-      "version": "1.0.5",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendarAndroid-v1.0.5/YesanCalendarAndroid-v1.0.5.apk",
-      "notes": "안드로이드·아이폰 v1.0.5 통합 (입력 16px 안정화, 음력 파서 강화, 부드러운 스와이프)",
-      "updated_at": "2026-12-12"
+      "version": "1.1.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendarAndroid-v1.1.0/YesanCalendarAndroid-v1.1.0.apk",
+      "notes": "태블릿 가로 전용 레이아웃(상단 통합 헤더·와이드 달력·우측 선택일 패널·4열 연간뷰) 및 태블릿 자동 회전 지원",
+      "updated_at": "2026-12-14"
     }
   }
 }
