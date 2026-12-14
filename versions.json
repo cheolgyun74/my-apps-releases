@@ -2,10 +2,10 @@
   "updated_at": "2026-12-14",
   "apps": {
     "DeskSuite": {
-      "version": "1.4.2",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.4.2/DeskSuite.exe",
-      "notes": "DeskExplorer 자동 새로고침 안정화(트레이 숨김 중 변경 보관·창 복귀 차분 동기화·공유폴더 보완) 및 Windows 10 안내 전체화면 상단·우측 1px 테두리선 제거",
-      "updated_at": "2026-12-12"
+      "version": "1.5.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.1/DeskSuite.exe",
+      "notes": "3 예보(상세 일기예보·옷차림·미세먼지·기상특보·주간예보) 신설 + 4 안내 전환, 3 예보 시 좌측 패널 상태 유지, 시간대별 그래프 호버 흔들림·범례 겹침 수정",
+      "updated_at": "2026-12-14"
     },
     "QuickShare": {
       "version": "1.0.0",
