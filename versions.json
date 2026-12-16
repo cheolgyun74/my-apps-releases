@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.2",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.2/DeskSuite.exe",
-      "notes": "v1.5.2: 주간 예보(7일) 7열 헤더 + 최고/최저 듀얼 곡선 그래프 개편, 시간대별 체감온도(파란 점선) 숫자 상시 표시 및 겹침 방지, 강수확률 물방울 SVG 아이콘 교체 및 왼쪽 정렬",
-      "updated_at": "2026-12-14"
+      "version": "1.5.3",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.3/DeskSuite.exe",
+      "notes": "v1.5.3: DeskExplorer 프리셋 순서 변경(마우스 드래그 삽입선 및 우클릭 좌/우 이동), 이미 선택된 파일 행 드래그 시 재선택 박스 오발동 수정 및 아이콘~파일명 연속 드래그 존 통합",
+      "updated_at": "2026-12-16"
     },
     "QuickShare": {
       "version": "1.0.0",
