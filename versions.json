@@ -2,9 +2,9 @@
   "updated_at": "2026-12-17",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.4",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.4/DeskSuite.exe",
-      "notes": "메모리 절감 1단계: 캘린더 하트비트 제거, 숨김 패널 폴링 일시정지, 미사용 CDN 제거",
+      "version": "1.5.5",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.5/DeskSuite.exe",
+      "notes": "v1.5.5: 메모리 절감 1단계(하트비트 제거·미사용 CDN 제거·숨김/4안내/최소화 폴링 정지) + 2단계(B1 트레이·최소화 시 WebView2 저메모리 모드 전환, B2 탐색기 내장 검색 인덱스 Box<str>·오프셋·스트리밍 다이어트)",
       "updated_at": "2026-12-17"
     },
     "QuickShare": {
