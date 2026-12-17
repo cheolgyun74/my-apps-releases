@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.3/DeskSuite.exe",
-      "notes": "v1.5.3: DeskExplorer 프리셋 순서 변경(마우스 드래그 삽입선 및 우클릭 좌/우 이동), 이미 선택된 파일 행 드래그 시 재선택 박스 오발동 수정 및 아이콘~파일명 연속 드래그 존 통합",
-      "updated_at": "2026-12-16"
+      "version": "1.5.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.4/DeskSuite.exe",
+      "notes": "메모리 절감 1단계: 캘린더 하트비트 제거, 숨김 패널 폴링 일시정지, 미사용 CDN 제거",
+      "updated_at": "2026-12-17"
     },
     "QuickShare": {
       "version": "1.0.0",
