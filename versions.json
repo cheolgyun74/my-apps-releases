@@ -32,9 +32,9 @@
       "updated_at": "2026-12-05"
     },
     "YesanCalendar": {
-      "version": "1.0.9",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.9/YesanCalendar.exe",
-      "notes": "v1.0.9: 메모리 경량화(1.5초 하트비트·미사용 CDN 제거, 최소화 시 60초 자동동기화 일시정지 및 WebView2 저메모리 모드 전환) + 로고 옆 고정폭(78px) 버전·업데이트 배지 통합(달그락거림 0px)",
+      "version": "1.0.10",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.10/YesanCalendar.exe",
+      "notes": "v1.0.10: 블랙선·글래스·다크 클래식 테마에서 설정 모달 버튼(기본 폴더 복원·업데이트 확인·폴더 변경) 및 헤더 컨트롤 가독성 수정",
       "updated_at": "2026-12-18"
     },
     "PdfEditStudio": {
