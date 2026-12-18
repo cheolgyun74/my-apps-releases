@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "apps": {
     "DeskSuite": {
       "version": "1.5.5",
@@ -32,10 +32,10 @@
       "updated_at": "2026-12-05"
     },
     "YesanCalendar": {
-      "version": "1.0.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.8/YesanCalendar.exe",
-      "notes": "상단 동기화 시간 표시 폭 고정(106px)으로 메뉴 흔들림 완전 해결",
-      "updated_at": "2026-12-05"
+      "version": "1.0.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendar-v1.0.9/YesanCalendar.exe",
+      "notes": "v1.0.9: 메모리 경량화(1.5초 하트비트·미사용 CDN 제거, 최소화 시 60초 자동동기화 일시정지 및 WebView2 저메모리 모드 전환) + 로고 옆 고정폭(78px) 버전·업데이트 배지 통합(달그락거림 0px)",
+      "updated_at": "2026-12-18"
     },
     "PdfEditStudio": {
       "version": "1.0.0",
