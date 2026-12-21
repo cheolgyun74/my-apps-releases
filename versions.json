@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-21",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.6/DeskSuite.exe",
-      "notes": "v1.5.6: 캘린더 공유 폴더 지정 및 시작 시 _auth 폴더에 token.json만 있어도 정상 인식하도록 보정 (YesanCalendar와 100% 일치)",
-      "updated_at": "2026-12-18"
+      "version": "1.5.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.7/DeskSuite.exe",
+      "notes": "v1.5.7: DeskExplorer 초고속 검색에서 한글 받침 조합 중(예: '써니텐') 마지막 받침이 반영되지 않던 IME 버그 수정 및 Enter 즉시 검색 지원",
+      "updated_at": "2026-12-21"
     },
     "QuickShare": {
       "version": "1.0.0",
