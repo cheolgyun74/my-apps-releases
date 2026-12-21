@@ -72,6 +72,12 @@
       "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/YesanCalendarAndroid-v1.1.0/YesanCalendarAndroid-v1.1.0.apk",
       "notes": "태블릿 가로 전용 레이아웃(상단 통합 헤더·와이드 달력·우측 선택일 패널·4열 연간뷰) 및 태블릿 자동 회전 지원",
       "updated_at": "2026-12-14"
+    },
+    "BatchPrintStudio": {
+      "version": "1.0.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/BatchPrintStudio-v1.0.0/BatchPrintStudio.exe",
+      "notes": "최초 릴리스: 이미지·아이폰 HEIC·PDF 통합 일괄 출력, 실시간 미리보기, 양면 앞면 맞춤, 통합 PDF 저장, 보내기 등록 및 자동 업데이트",
+      "updated_at": "2026-12-21"
     }
   }
 }
