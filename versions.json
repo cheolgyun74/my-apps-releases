@@ -2,9 +2,9 @@
   "updated_at": "2026-12-22",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.8/DeskSuite.exe",
-      "notes": "DeskExplorer 상단 툴바에 DeskDisk 용량 분석 토글 통합 (병렬 스캔, 최근 7일/30일 급증 파일 추적, Squarified Treemap, Q-Dir 바로 열기 및 자동 메모리 회수)",
+      "version": "1.5.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.9/DeskSuite.exe",
+      "notes": "용량분석(DeskDisk) 별도 앱 분리 — DeskExplorer에서 용량분석 토글 제거 및 경량화",
       "updated_at": "2026-12-22"
     },
     "QuickShare": {
