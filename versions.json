@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.7",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.7/DeskSuite.exe",
-      "notes": "v1.5.7: DeskExplorer 초고속 검색에서 한글 받침 조합 중(예: '써니텐') 마지막 받침이 반영되지 않던 IME 버그 수정 및 Enter 즉시 검색 지원",
-      "updated_at": "2026-12-21"
+      "version": "1.5.8",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.8/DeskSuite.exe",
+      "notes": "DeskExplorer 상단 툴바에 DeskDisk 용량 분석 토글 통합 (병렬 스캔, 최근 7일/30일 급증 파일 추적, Squarified Treemap, Q-Dir 바로 열기 및 자동 메모리 회수)",
+      "updated_at": "2026-12-22"
     },
     "QuickShare": {
       "version": "1.0.0",
