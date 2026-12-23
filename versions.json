@@ -2,9 +2,9 @@
   "updated_at": "2026-12-23",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.0/DeskSuite.exe",
-      "notes": "DeskExplorer 안전장치 추가 (5개 이상 대량 복사·이동 확인창, Ctrl+Z 실행 취소, 영구 작업 기록 및 원클릭 되돌리기)",
+      "version": "1.6.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.1/DeskSuite.exe",
+      "notes": "DeskExplorer 상단 메뉴 슬림화(즐겨찾기·전체 삭제, 기록 단축), 각 패널 새로고침 옆 +폴더 이동, 좌측 하단 서랍형 2/3/4분할 독 배치",
       "updated_at": "2026-12-23"
     },
     "QuickShare": {
