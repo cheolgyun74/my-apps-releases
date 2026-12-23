@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "apps": {
     "DeskSuite": {
-      "version": "1.5.9",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.9/DeskSuite.exe",
-      "notes": "용량분석(DeskDisk) 별도 앱 분리 — DeskExplorer에서 용량분석 토글 제거 및 경량화",
-      "updated_at": "2026-12-22"
+      "version": "1.5.10",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.5.10/DeskSuite.exe",
+      "notes": "캘린더 일정 복사 기능 추가 (상세 모달 복사 버튼, 다일 일정 기간 자동 유지, 공용↔개인 크로스 복사, 장소 보존)",
+      "updated_at": "2026-12-23"
     },
     "QuickShare": {
       "version": "1.0.0",
