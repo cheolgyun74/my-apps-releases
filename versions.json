@@ -2,9 +2,9 @@
   "updated_at": "2026-12-23",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.2",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.2/DeskSuite.exe",
-      "notes": "DeskExplorer 상단 메뉴 순서 정리(검색→기록→프리셋) 및 우측 끝 더보기(⋯) 고정, 작업기록 팝오버 버튼 기준 정렬",
+      "version": "1.6.3",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.3/DeskSuite.exe",
+      "notes": "DeskShelf 잠금 ON 시 검정 솔리드 강조, DeskCalendar 제목 옆 연필 버튼 제거, 상단 쉘 설정을 간단설정으로 정리",
       "updated_at": "2026-12-23"
     },
     "QuickShare": {
