@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.3/DeskSuite.exe",
-      "notes": "DeskShelf 잠금 ON 시 검정 솔리드 강조, DeskCalendar 제목 옆 연필 버튼 제거, 상단 쉘 설정을 간단설정으로 정리",
-      "updated_at": "2026-12-23"
+      "version": "1.6.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.4/DeskSuite.exe",
+      "notes": "안내 모드 2종(명판형·대형 시계형) 지원: 화면을 꽉 채우는 6자리 3D 플립 시계(시:분:초), 상단 날짜·실시간 날씨 연동, 하단 1줄 간결 상태 표시",
+      "updated_at": "2026-12-24"
     },
     "QuickShare": {
       "version": "1.0.0",
