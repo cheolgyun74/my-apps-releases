@@ -2,9 +2,9 @@
   "updated_at": "2026-12-24",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.6/DeskSuite.exe",
-      "notes": "Pretendard 폰트(Regular·Bold woff2) 바이너리 완전 내장: 노트북·사무실·오프라인 모든 PC에서 동일한 플립 시계 및 UI 폰트 보장",
+      "version": "1.6.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.7/DeskSuite.exe",
+      "notes": "전체화면 안내(시계형·명판형) 외곽 이중 CSS 테두리 완전 제거 및 Windows 11 DWM 테두리·둥근 모서리·1px 상단 마진·WebView2 고배율 배경 틈 원천 차단",
       "updated_at": "2026-12-24"
     },
     "QuickShare": {
