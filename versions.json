@@ -2,9 +2,9 @@
   "updated_at": "2026-12-24",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.7",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.7/DeskSuite.exe",
-      "notes": "전체화면 안내(시계형·명판형) 외곽 이중 CSS 테두리 완전 제거 및 Windows 11 DWM 테두리·둥근 모서리·1px 상단 마진·WebView2 고배율 배경 틈 원천 차단",
+      "version": "1.6.8",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.8/DeskSuite.exe",
+      "notes": "전체화면 좌측 8px 틈 완전 해결(with_undecorated_shadow(false) + 순수 동기 Win32 전체화면 + WebView2 SetBounds 강제 동기화) 및 [4 안내] 1클릭 즉시 전체화면 실행 · ESC/더블클릭 직전 업무 화면 복귀",
       "updated_at": "2026-12-24"
     },
     "QuickShare": {
