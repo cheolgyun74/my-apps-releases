@@ -2,9 +2,9 @@
   "updated_at": "2026-12-24",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.4",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.4/DeskSuite.exe",
-      "notes": "안내 모드 2종(명판형·대형 시계형) 지원: 화면을 꽉 채우는 6자리 3D 플립 시계(시:분:초), 상단 날짜·실시간 날씨 연동, 하단 1줄 간결 상태 표시",
+      "version": "1.6.5",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.5/DeskSuite.exe",
+      "notes": "시계형 안내 모드 Fliqlo 3칸 초대형 플립(08·59·44) 전환, 680ms 부드러운 단일 양면 3D 플립 물리 애니메이션 적용, 오전/오후(AM/PM) 구분 및 날짜·시계·안내 간격 응집 정렬",
       "updated_at": "2026-12-24"
     },
     "QuickShare": {
