@@ -2,9 +2,9 @@
   "updated_at": "2026-12-24",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.5",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.5/DeskSuite.exe",
-      "notes": "시계형 안내 모드 Fliqlo 3칸 초대형 플립(08·59·44) 전환, 680ms 부드러운 단일 양면 3D 플립 물리 애니메이션 적용, 오전/오후(AM/PM) 구분 및 날짜·시계·안내 간격 응집 정렬",
+      "version": "1.6.6",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.6/DeskSuite.exe",
+      "notes": "Pretendard 폰트(Regular·Bold woff2) 바이너리 완전 내장: 노트북·사무실·오프라인 모든 PC에서 동일한 플립 시계 및 UI 폰트 보장",
       "updated_at": "2026-12-24"
     },
     "QuickShare": {
