@@ -86,9 +86,9 @@
       "updated_at": "2026-12-22"
     },
     "DeskSuiteTeam": {
-      "version": "1.0.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.6/DeskSuiteTeam.exe",
-      "notes": "v1.0.6: 모니터 좌우 이동·맞교환 및 4안내 전체화면 진입/복귀 시 창 덜컥거림 제거 (DWM 전환 최적화·단일 스텝 전환·이동 저장 디바운스)",
+      "version": "1.0.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.7/DeskSuiteTeam.exe",
+      "notes": "v1.0.7: DWM 줌 애니메이션 영구 비활성화 · 최대화 모니터 좌우 이동 중간 축소 제거(0px 리사이즈) · 4안내 ESC 복귀 검은 커튼 2단계 동기화로 덜컥거림 완전 해소",
       "updated_at": "2026-12-30"
     }
   }
