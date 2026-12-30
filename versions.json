@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.5",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.5/DeskPhotoStudio.exe",
-      "notes": "v1.5.5: 붙임 배지 헤더(드래그 너비 조절·22pt 기본), 4대 스마트 메뉴 자동 비활성화 및 길 위의 인문학(붙임1) 업그레이드",
+      "version": "1.5.6",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.6/DeskPhotoStudio.exe",
+      "notes": "v1.5.6: 붙임 배지 모드 전환 시 기존 부제목·기관명 줄 본문 자동 숨김(데이터 보존)",
       "updated_at": "2026-12-30"
     },
     "YesanCalendarAndroid": {
