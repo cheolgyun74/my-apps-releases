@@ -2,10 +2,10 @@
   "updated_at": "2026-12-30",
   "apps": {
     "DeskSuite": {
-      "version": "1.6.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.8/DeskSuite.exe",
-      "notes": "전체화면 좌측 8px 틈 완전 해결(with_undecorated_shadow(false) + 순수 동기 Win32 전체화면 + WebView2 SetBounds 강제 동기화) 및 [4 안내] 1클릭 즉시 전체화면 실행 · ESC/더블클릭 직전 업무 화면 복귀",
-      "updated_at": "2026-12-24"
+      "version": "1.6.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.6.9/DeskSuite.exe",
+      "notes": "v1.6.9: DeskExplorer 내장 전체검색 고도화 (OS/캐시 폴더 제외로 업무파일 누락 해결, Win32 고속 2단계 스캔, 최신 수정순 정렬, 바탕화면·문서·다운로드 실시간 자동 반영, 상위폴더 경로 포함 검색)",
+      "updated_at": "2026-12-30"
     },
     "QuickShare": {
       "version": "1.0.0",
