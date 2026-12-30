@@ -86,9 +86,9 @@
       "updated_at": "2026-12-22"
     },
     "DeskSuiteTeam": {
-      "version": "1.0.7",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.7/DeskSuiteTeam.exe",
-      "notes": "v1.0.7: DWM 줌 애니메이션 영구 비활성화 · 최대화 모니터 좌우 이동 중간 축소 제거(0px 리사이즈) · 4안내 ESC 복귀 검은 커튼 2단계 동기화로 덜컥거림 완전 해소",
+      "version": "1.0.8",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.8/DeskSuiteTeam.exe",
+      "notes": "v1.0.8: 모니터 좌우 이동 및 4안내 ESC 복귀 시 SetWindowPlacement 내부 축소(1840x960) 완전 제거(ShowWindow SW_MAXIMIZE 교체) · 복귀 커튼 2프레임 동기화 · 캘린더 리사이즈 디바운스",
       "updated_at": "2026-12-30"
     }
   }
