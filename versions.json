@@ -86,9 +86,9 @@
       "updated_at": "2026-12-22"
     },
     "DeskSuiteTeam": {
-      "version": "1.0.1",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.1/DeskSuiteTeam.exe",
-      "notes": "v1.0.1: 파일 모드(Alt+2) 기본 배치에서 시계가 펼쳐져 보이도록 기본값 수정",
+      "version": "1.0.2",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.2/DeskSuiteTeam.exe",
+      "notes": "v1.0.2: QuickShare 기본 다운로드 저장 폴더를 Windows 기본 다운로드(Downloads) 폴더로 변경 (사용자가 [변경] 버튼으로 자유롭게 변경 가능)",
       "updated_at": "2026-12-30"
     }
   }
