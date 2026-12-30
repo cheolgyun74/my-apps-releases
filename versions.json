@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.6/DeskPhotoStudio.exe",
-      "notes": "v1.5.6: 붙임 배지 모드 전환 시 기존 부제목·기관명 줄 본문 자동 숨김(데이터 보존)",
+      "version": "1.5.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.7/DeskPhotoStudio.exe",
+      "notes": "v1.5.7: 행·열 배치 변경 시 기존 내용 칸 물리 크기 보존 및 항목 수 기반 비율 최적화",
       "updated_at": "2026-12-30"
     },
     "YesanCalendarAndroid": {
