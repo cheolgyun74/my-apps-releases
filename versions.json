@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-30",
   "apps": {
     "DeskSuite": {
       "version": "1.6.8",
@@ -62,10 +62,10 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.3/DeskPhotoStudio.exe",
-      "notes": "v1.5.3: 표지 기관 로고+기관명 완벽 정중앙 보정, 표지 부제목 상하좌우 4방향 드래그 및 좌우 이동·개별 정렬 지원",
-      "updated_at": "2026-12-09"
+      "version": "1.5.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.4/DeskPhotoStudio.exe",
+      "notes": "v1.5.4: 기본 템플릿 17종(길 위의 인문학 포함) 내장 및 DeskPhotoStudio_Setup.exe 설치 파일 통일",
+      "updated_at": "2026-12-30"
     },
     "YesanCalendarAndroid": {
       "version": "1.1.0",
