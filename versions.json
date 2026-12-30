@@ -86,9 +86,9 @@
       "updated_at": "2026-12-22"
     },
     "DeskSuiteTeam": {
-      "version": "1.0.5",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.5/DeskSuiteTeam.exe",
-      "notes": "v1.0.5: 상단 바 [❓ 도움말] 버튼 추가 (그림 포함 사용 설명서 내장 뷰어 · PDF 인쇄 · 외부 브라우저 열기 · F1 단축키)",
+      "version": "1.0.6",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.6/DeskSuiteTeam.exe",
+      "notes": "v1.0.6: 모니터 좌우 이동·맞교환 및 4안내 전체화면 진입/복귀 시 창 덜컥거림 제거 (DWM 전환 최적화·단일 스텝 전환·이동 저장 디바운스)",
       "updated_at": "2026-12-30"
     }
   }
