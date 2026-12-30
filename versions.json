@@ -2,9 +2,9 @@
   "updated_at": "2026-12-30",
   "apps": {
     "DeskSuite": {
-      "version": "1.7.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.7.3/DeskSuite.exe",
-      "notes": "v1.7.3: 모니터 좌우 이동 및 4안내 ESC 복귀 시 SetWindowPlacement 내부 축소(1840x960) 완전 제거(ShowWindow SW_MAXIMIZE 교체) · 복귀 커튼 2프레임 동기화 · 캘린더 리사이즈 디바운스",
+      "version": "1.7.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuite-v1.7.4/DeskSuite.exe",
+      "notes": "v1.7.4: 모니터 맞교환 시 반대쪽 최대화 외부 창도 축소 없이 직접 이동(WM_SIZE 0회 텔레포트)",
       "updated_at": "2026-12-30"
     },
     "QuickShare": {
