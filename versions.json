@@ -86,9 +86,9 @@
       "updated_at": "2026-12-22"
     },
     "DeskSuiteTeam": {
-      "version": "1.0.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.0/DeskSuiteTeam.exe",
-      "notes": "DeskSuite Team v1.0.0 최초 릴리스 — PC 로컬 우선 캘린더(오프라인 공휴일·JSON 백업/복원·추후 구글 API/개인·공용 선택 연동), 1인 로컬모드 작성자 뱃지 자동 숨김, 그림 사용 가이드, Everything 없이 동작하는 초고속 실시간 내장 전체검색",
+      "version": "1.0.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.1/DeskSuiteTeam.exe",
+      "notes": "v1.0.1: 파일 모드(Alt+2) 기본 배치에서 시계가 펼쳐져 보이도록 기본값 수정",
       "updated_at": "2026-12-30"
     }
   }
