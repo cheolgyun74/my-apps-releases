@@ -84,6 +84,12 @@
       "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskDisk-v1.0.0/DeskDisk.exe",
       "notes": "DeskDisk v1.0.0 최초 릴리즈 — 3단계 자동 안전 보호(안전 정리/확인 필요/삭제 금지), 안심 정리만 탭, 최근 7일/30일 급증 대용량 추적, Squarified Treemap, Windows 디스크 정리 연동, 관리자 스캔, 1초 자동 업데이트",
       "updated_at": "2026-12-22"
+    },
+    "DeskSuiteTeam": {
+      "version": "1.0.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.0/DeskSuiteTeam.exe",
+      "notes": "DeskSuite Team v1.0.0 최초 릴리스 — PC 로컬 우선 캘린더(오프라인 공휴일·JSON 백업/복원·추후 구글 API/개인·공용 선택 연동), 1인 로컬모드 작성자 뱃지 자동 숨김, 그림 사용 가이드, Everything 없이 동작하는 초고속 실시간 내장 전체검색",
+      "updated_at": "2026-12-30"
     }
   }
 }
