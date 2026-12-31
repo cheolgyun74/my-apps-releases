@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.8/DeskPhotoStudio.exe",
-      "notes": "v1.6.8: 사이드바 4대 메뉴 100% 풀하이트 상·하단 10px 칼정렬, 제목·표지 3번째 표지 빠른 켜기 카드 추가, 하단 빠른 도크 354px 확대(화면 높이별 자동 반응형)",
+      "version": "1.6.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.9/DeskPhotoStudio.exe",
+      "notes": "v1.6.9: 화이트선 테마 용지 하단 [사진 칸 추가] 바·사진 카드 호버 툴바 직각(0px) 순백 리디자인 및 사이드바 활성 탭 산뜻한 블루 통일",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
