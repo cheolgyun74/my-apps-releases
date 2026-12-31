@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.7",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.7/DeskPhotoStudio.exe",
-      "notes": "v1.6.7: 기본값 미지정 시 최근 사용 템플릿 → 즐겨찾기 1번 자동 이어쓰기 적용 및 옛 샘플 양식(예산군 현장 사진대지) 원천 제거",
+      "version": "1.6.8",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.8/DeskPhotoStudio.exe",
+      "notes": "v1.6.8: 사이드바 4대 메뉴 100% 풀하이트 상·하단 10px 칼정렬, 제목·표지 3번째 표지 빠른 켜기 카드 추가, 하단 빠른 도크 354px 확대(화면 높이별 자동 반응형)",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
