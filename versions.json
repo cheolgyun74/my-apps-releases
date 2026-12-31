@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.7.0",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.7.0/DeskPhotoStudio.exe",
-      "notes": "v1.7.0: 사이드바 상단 5탭 개편(제목/표지/표·항목/사진/간격·여백), 표지 메뉴 독립 통합(ON/OFF·4종 스타일·부제목/기관명 연동), 제목 정렬(왼쪽/가운데/오른쪽) 및 부제목 크기 칼정렬",
+      "version": "1.7.1",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.7.1/DeskPhotoStudio.exe",
+      "notes": "v1.7.1: 하단 빠른 도크 [⤢ 확장 / ⤡ 접기] 동시 보기 개편(빠른 템플릿 + 빠른 사진 한 화면 작업) 및 상단 5탭 순서(표지·제목·표·항목·사진·간격·여백) 개편",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
