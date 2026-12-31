@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.8",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.8/DeskPhotoStudio.exe",
-      "notes": "v1.5.8: PDF 저장/인쇄 분리(제목 기반 파일명·저장 폴더 지정·저장 후 자동 열기), 전체 UI 직각(0px) 및 기본 화이트선 테마, 테마 설정 이동, 상단 버튼 정리, 템플릿 저장 팝업 가독성 수정, 중앙 자동 업데이트 안내 팝업 추가",
+      "version": "1.5.9",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.9/DeskPhotoStudio.exe",
+      "notes": "v1.5.9: 사이드바 수치 조절 행(제목 크기·간격/글자 크기·라벨 너비) 0px 칼정렬, 화이트선 테마 3단 고대비 리디자인, 사이드바 하단 2탭 빠른 작업 도크(★ 빠른 템플릿 원클릭 전환 + 🖼️ 빠른 사진 클릭 삽입) 추가",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
