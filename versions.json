@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.9",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.9/DeskPhotoStudio.exe",
-      "notes": "v1.5.9: 사이드바 수치 조절 행(제목 크기·간격/글자 크기·라벨 너비) 0px 칼정렬, 화이트선 테마 3단 고대비 리디자인, 사이드바 하단 2탭 빠른 작업 도크(★ 빠른 템플릿 원클릭 전환 + 🖼️ 빠른 사진 클릭 삽입) 추가",
+      "version": "1.5.10",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.10/DeskPhotoStudio.exe",
+      "notes": "v1.5.10: 하단 빠른 작업 도크 고정 높이(238px) 무진동 전환, 빠른 사진 3줄(12장) 세로/가로 원본 비율 유지 및 세로 배지, 빠른 템플릿 2×2 실물 축소 미리보기(4개 한눈에+스크롤) 적용",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
