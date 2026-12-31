@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.5",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.5/DeskPhotoStudio.exe",
-      "notes": "v1.6.5: 화이트선 테마 파랑·초록 솔리드 버튼 흰 글씨 가독성 완전 복구 및 템플릿 카드별 📌 기본값 원클릭 지정·해제 토글 통합",
+      "version": "1.6.6",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.6/DeskPhotoStudio.exe",
+      "notes": "v1.6.6: 시작 기본값 미지정 시 기존 템플릿 강제 로드 제거, 상단 [기본값 미지정] 표시 및 중립 선택 대기 화면 적용",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
