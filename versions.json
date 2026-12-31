@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.5.10",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.5.10/DeskPhotoStudio.exe",
-      "notes": "v1.5.10: 하단 빠른 작업 도크 고정 높이(238px) 무진동 전환, 빠른 사진 3줄(12장) 세로/가로 원본 비율 유지 및 세로 배지, 빠른 템플릿 2×2 실물 축소 미리보기(4개 한눈에+스크롤) 적용",
+      "version": "1.6.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.0/DeskPhotoStudio.exe",
+      "notes": "v1.6.0: 하단 빠른 도크 대형화(326px 무진동·소형 화면 반응형 보호), 빠른 사진 3×3 대형 썸네일(420px 고화질) + 마우스 호버 확대 미리보기 팝업, 빠른 템플릿 2×2 대형 실물 축소 미리보기 적용",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
