@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.3",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.3/DeskPhotoStudio.exe",
-      "notes": "v1.6.3: 이미 넣은 사진(✓ 넣음) 중복 삽입 원천 방지 및 [사진 비우기] 버튼 직상단 테마 맞춤 확인 팝업 적용",
+      "version": "1.6.4",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.4/DeskPhotoStudio.exe",
+      "notes": "v1.6.4: 템플릿 관리 모달 화이트선 3단 고대비 리디자인, 시작 기본값 해제 버튼 추가, 하단 시작 시 자동 열기 직각 스위치 박스 개편(스마트 연동)",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
