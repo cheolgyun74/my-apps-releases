@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.2",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.2/DeskPhotoStudio.exe",
-      "notes": "v1.6.2: 빠른 사진 3종 하이브리드 삽입(클릭 다중 순서 선택·더블클릭 즉시 삽입·원하는 칸으로 드래그 앤 드롭 교체) 및 이미 넣은 사진 ✓ 표시 추가",
+      "version": "1.6.3",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.3/DeskPhotoStudio.exe",
+      "notes": "v1.6.3: 이미 넣은 사진(✓ 넣음) 중복 삽입 원천 방지 및 [사진 비우기] 버튼 직상단 테마 맞춤 확인 팝업 적용",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
