@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.6",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.6/DeskPhotoStudio.exe",
-      "notes": "v1.6.6: 시작 기본값 미지정 시 기존 템플릿 강제 로드 제거, 상단 [기본값 미지정] 표시 및 중립 선택 대기 화면 적용",
+      "version": "1.6.7",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.7/DeskPhotoStudio.exe",
+      "notes": "v1.6.7: 기본값 미지정 시 최근 사용 템플릿 → 즐겨찾기 1번 자동 이어쓰기 적용 및 옛 샘플 양식(예산군 현장 사진대지) 원천 제거",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
