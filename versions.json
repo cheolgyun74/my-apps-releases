@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "apps": {
     "DeskSuite": {
       "version": "1.7.4",
@@ -86,10 +86,10 @@
       "updated_at": "2026-12-22"
     },
     "DeskSuiteTeam": {
-      "version": "1.0.9",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.0.9/DeskSuiteTeam.exe",
-      "notes": "v1.0.9: 모니터 맞교환 시 반대쪽 최대화 외부 창도 축소 없이 직접 이동(WM_SIZE 0회 텔레포트)",
-      "updated_at": "2026-12-30"
+      "version": "1.1.0",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskSuiteTeam-v1.1.0/DeskSuiteTeam.exe",
+      "notes": "인수인계용 전체 초기화(개인정보 완전 삭제), 캘린더 카테고리 프리셋(기본 범용/문예회관), 다중 구글 캘린더 구독(목록 불러오기·병렬조회·읽기/쓰기 구분) 추가",
+      "updated_at": "2026-12-31"
     }
   }
 }
