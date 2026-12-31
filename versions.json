@@ -62,9 +62,9 @@
       "updated_at": "2026-12-05"
     },
     "DeskPhotoStudio": {
-      "version": "1.6.1",
-      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.1/DeskPhotoStudio.exe",
-      "notes": "v1.6.1: 빠른 사진 도크 상단에 [📂 폴더 변경] 버튼 추가 (중복 폴더명 제거 · 환경설정 사진 기본 경로와 실시간 양방향 연동)",
+      "version": "1.6.2",
+      "url": "https://github.com/cheolgyun74/my-apps-releases/releases/download/DeskPhotoStudio-v1.6.2/DeskPhotoStudio.exe",
+      "notes": "v1.6.2: 빠른 사진 3종 하이브리드 삽입(클릭 다중 순서 선택·더블클릭 즉시 삽입·원하는 칸으로 드래그 앤 드롭 교체) 및 이미 넣은 사진 ✓ 표시 추가",
       "updated_at": "2026-12-31"
     },
     "YesanCalendarAndroid": {
